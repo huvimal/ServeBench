@@ -10,3 +10,4 @@ HUONG_DAN*.md
 llama-server-*.log
 *.gguf
 models/
+bin/

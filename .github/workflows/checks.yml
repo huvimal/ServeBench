@@ -45,12 +45,10 @@ jobs:
         with: {python-version: "3.12"}
       - name: Get llama.cpp and the model files
         run: |
+          set -o pipefail
           lscpu | grep -E "Model name|^CPU\(s\)"
-          mkdir -p bin models
-          tag=$(gh release view --repo ggml-org/llama.cpp --json tagName --jq .tagName); echo "llama.cpp $tag"
-          gh release download "$tag" --repo ggml-org/llama.cpp --pattern "llama-$tag-bin-ubuntu-x64.*" --dir bin
-          cd bin; for f in *; do case $f in *.zip) unzip -q "$f";; *) tar xf "$f";; esac; done; cd ..
-          echo "LLAMA_SERVER=$PWD/$(find bin -name llama-server -type f | head -1)" >> "$GITHUB_ENV"
+          mkdir -p models
+          echo "LLAMA_SERVER=$(python -m llm.get_llama_cpp)" >> "$GITHUB_ENV"
           for q in ${{ matrix.files }}; do curl -fsSL --retry 3 -o "models/$q.gguf" "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-$q.gguf"; done; ls -l models
       - run: python -m llm.bench ${{ matrix.kind }} $(for q in ${{ matrix.files }}; do echo models/$q.gguf; done)
       - if: failure()
