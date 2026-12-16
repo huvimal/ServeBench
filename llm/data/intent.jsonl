@@ -1,0 +1,300 @@
+{"id": "m001", "input": "bạn có thể chơi game liên minh huyền thoại cho tôi không", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m002", "input": "lặp lại sự kiện này", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m003", "input": "bạn có thể cho tôi biết tin tức mới nhất không", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m004", "input": "vui lòng gửi email đến bạn tôi", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m005", "input": "mặt trời cách xa bao nhiêu", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m006", "input": "nhắc tôi về", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m007", "input": "tin tức về chế độ ăn thực vật", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m008", "input": "chỉ tôi công thức mì ý ngon nhất", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m009", "input": "tôi có lời mời kết bạn mới nào không", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m010", "input": "tôi nên mặc áo khoác gì", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m011", "input": "cho tôi biết khả năng mưa ở phan thiết bình thuận hôm nay", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m012", "input": "vị trí", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m013", "input": "đọc thư điện tử", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m014", "input": "gửi nhắc nhở trước cuộc họp", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m015", "input": "gọi đặt mang đi", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m016", "input": "làm thế nào để bắt thóp phụ nữ", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m017", "input": "phát nhạc pop trên v. o. v.", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m018", "input": "fongs chỉ có ăn tại chỗ phải không", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m019", "input": "bạn có thể tăng âm lượng", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m020", "input": "nhắc tôi về số lượng danh sách tôi có", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m021", "input": "thêm một nhắc nhở về hội nghị ngày mai tại cần thơ", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m022", "input": "bất kỳ email tin tức mới nào về ánh sáng", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m023", "input": "kiểm tra email từ oanh", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m024", "input": "vui lòng bật danh sách nhạc rap yêu thích của tôi", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m025", "input": "tôi cần một tách cà phê", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m026", "input": "di chuyển sang tập tiếp theo của f. m. chín mươi mổt", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m027", "input": "mười phần trăm cuả bốn mươi đô là gì", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m028", "input": "câu chuyện mới nhất từ v. t. v. ba là gì", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m029", "input": "chuyển chế độ im lặng", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m030", "input": "đặt báo thức lúc bảy giờ sáng", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m031", "input": "làm như thường lệ của tôi", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m032", "input": "thêm vào lịch và lặp lại", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m033", "input": "tra cứu định nghĩa của phạm lỗi", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m034", "input": "nhắc đám cưới vinh", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m035", "input": "kẻ khuất phục được định nghĩa như thế nào", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m036", "input": "có bất kỳ buổi biểu diễn sắp tới nào bởi", "checks": {"equals": "music"}, "group": "music"}
+{"id": "m037", "input": "dự báo mười ngày", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m038", "input": "tỷ giá hối đoái trong khu vực này là bao nhiêu", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m039", "input": "đặt vé tàu một chiều cho thứ ba này lúc chín giờ sáng", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m040", "input": "ghi nhớ email này", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m041", "input": "phát f. m.", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m042", "input": "thêm cuộc họp nhân sự vào ngày hai mươi mốt lúc bảy giờ", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m043", "input": "tôi có thể xem bộ phim nào vào tối nay ở nha trang", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m044", "input": "bắt đầu một danh sách mới", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m045", "input": "tôi muốn nghe truyện cười", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m046", "input": "cài báo thức mới cho thời gian đó", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m047", "input": "máy hút bụi phòng khách ngay bây giờ", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m048", "input": "tôi cần ánh sáng đỏ", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m049", "input": "bạn có thể đặt sushi cho bữa tối tối nay không", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m050", "input": "cuộc hẹn chín giờ sáng của tôi ở đâu", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m051", "input": "tóm tắt chi tiết thời tiết trong tuần", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m052", "input": "gửi thư điện tử cho sếp của tôi rằng tôi sẽ đến muộn hôm nay vì có việc khẩn cấp và xin lỗi ông ấy vì đã bỏ lỡ cuộc họp hôm nay", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m053", "input": "vui lòng tạo một danh sách mới", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m054", "input": "tôi muốn biết quán rượu có đánh giá ngon nhất trong khu phố", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m055", "input": "tin tức từ c. n. n.", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m056", "input": "thời tiết ở long an hôm nay thế nào", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m057", "input": "báo cáo thời tiết của largo", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m058", "input": "giờ ở california và new york cách nhau mấy tiếng", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m059", "input": "phát nhạc yêu thích của tôi bây giờ", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m060", "input": "có thông tin mới nào về bức tường biên giới mỹ mêxicô không", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m061", "input": "còn bạn thì sao", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m062", "input": "tôi cần biết là mr. pizza có giao hàng hay không", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m063", "input": "olly tweet vinmart và nói với họ rằng dịch vụ khách hàng của họ thật tồi tệ", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m064", "input": "phát lại podcast vừa phát", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m065", "input": "tôi có nên thay sớm bánh xe bằng bánh xe đi tuyết hay không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m066", "input": "nào hãy xem tất cả các nhắc nhở còn tồn đọng", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m067", "input": "bật máy pha cà phê", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m068", "input": "xóa cụm từ cuối cùng", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m069", "input": "ngày nào trong tuần là ngày một tháng tư", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m070", "input": "xoá mục lịch", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m071", "input": "tôi muốn tắt ổ cắm thông minh ngay bây giờ", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m072", "input": "đưa cho tôi các lịch sự kiện của ngày hôm nay sau sáu giờ chiều", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m073", "input": "olly ngày halloween là ngày nào trong tuần", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m074", "input": "viết một email đến gia đình tôi nói rằng tôi yêu tất cả mọi ngừoi", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m075", "input": "tìm kiếm rạp chiếu phim gần tôi", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m076", "input": "bỏ cuộc hẹn với nha sỹ của tôi khỏi lịch trình hôm nay", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m077", "input": "thêm thông tin về sự kiện này", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m078", "input": "kinh tuyến gốc ở đâu", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m079", "input": "thêm báo thức lúc sáu giờ buổi sáng ngày mai", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m080", "input": "vui lòng lặp lại danh sách mua sắm của tôi", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m081", "input": "hãy mở sách nói đầu tiên trong danh sách của tôi", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m082", "input": "xóa danh sách có tên thời gian tiệc tùng", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m083", "input": "mấy tiếng nữa sẽ là nửa đêm ở luân đôn anh", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m084", "input": "khi nào cà phê ý đóng cửa từ bữa trưa đến bữa tối", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m085", "input": "tôi thích bài hát này bạn có thể làm ơn lưu nó vào trong danh sách có tên nhảy và ghi nhớ rằng tôi thích nó", "checks": {"equals": "music"}, "group": "music"}
+{"id": "m086", "input": "phát người hãy quên em đi bởi mỹ tâm", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m087", "input": "xóa nó", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m088", "input": "thành phố rẻ hơn hay đắt hơn để sống", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m089", "input": "đăng này mọi người trên facebook", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m090", "input": "báo thức mới cho sáu giờ sáng", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m091", "input": "tôi nên nấu gì cho bữa tối", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m092", "input": "đăng tin nhắn bây giờ", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m093", "input": "chủ đề", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m094", "input": "có bất kỳ tin tức gì về nhiệm kỳ tổng thống không", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m095", "input": "nhiệt độ là bao nhiêu", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m096", "input": "vui lòng xóa danh sách mua sắm của tôi", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m097", "input": "tìm cho tôi một vé tàu hỏa đi hà nội", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m098", "input": "tỷ giá đô la có tăng không", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m099", "input": "cho tôi biết đại dương lớn nhất trên thế giới", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m100", "input": "nhắc tôi sinh nhật của hoa trước hai mươi bốn giờ", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m101", "input": "cho tôi biết tất cả các sự kiện ở quê nhà", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m102", "input": "xóa danh sách nhạc cũ", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m103", "input": "phim mới nhất ra rạp", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m104", "input": "có thể nhiều vỏ sò đã được bán một cách ngẫu nhiên bên bờ biển", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m105", "input": "bây giờ là mấy giờ ở hà nội", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m106", "input": "đã liên lạc với huy chưa", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m107", "input": "set giờ ăn trưa mỗi ngày vào lúc mười hai rưỡi", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m108", "input": "j. k. rowling mấy tuổi", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m109", "input": "chạy máy hút bụi", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m110", "input": "thêm cái này vào danh sách", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m111", "input": "kiểm tra những lời nhắc của tôi", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m112", "input": "bạn có thể thấy nga từ alaska", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m113", "input": "bộ phim hay về người hà nội từ năm hai ngàn không trăm mười sáu", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m114", "input": "gửi thư điện tử cho vy để cô ấy biết chúng tôi đang trên đường tới", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m115", "input": "tôi đang có bao nhiêu danh sách", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m116", "input": "vui lòng đặt lời nhắc trong lịch của tôi về cuộc họp của tôi ngày hai mươi lăm tháng ba", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m117", "input": "thay mức âm lượng lên mức to nhất", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m118", "input": "miêu tả cát đá", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m119", "input": "tôi có cần áo len hôm nay không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m120", "input": "đề cập đến sự kiện trong lịch với những người khác", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m121", "input": "thống kê tội phạm mới nhất trong khu vực tôi là gì", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m122", "input": "đăng một dòng tweet như sau có hai đứa nhóc đang chơi trốn tìm bởi đen vâu lên tài khoản của tôi", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m123", "input": "kiểm tra định nghĩa của thất thường", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m124", "input": "xoài là gì", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m125", "input": "mong muốn của tôi là nghe một vài bản nhạc đồng quê", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m126", "input": "phát nó lại", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m127", "input": "đặt lời nhắc để in tài liệu vào sáng thứ ba", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m128", "input": "vui lòng tìm hướng đi", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m129", "input": "tôi muốn nó có thể tính toán câu trả lời từ kết quả tìm kiếm như google đã làm", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m130", "input": "gửi lời mời ăn trưa cho minh và hoa vào mười một giờ sáng thứ ba", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m131", "input": "làm sáng lên các bóng đèn trong nhà bếp", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m132", "input": "bắt đầu podcast tiếp theo", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m133", "input": "phát tiếp hành trình về phương đông từ nơi tôi đã bỏ dỡ lần cuối", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m134", "input": "sức khỏe", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m135", "input": "trả lời thư điện tử của tôi từ vũ cho họ biết tôi sẽ gặp họ vào ngày mai", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m136", "input": "bắt đầu danh sách nhạc lúc dắt chó đi bộ", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m137", "input": "xóa tất cả các sự kiện trong lịch của tôi", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m138", "input": "có sự kiện đặc biệt nào gần đây cuối tuần này không", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m139", "input": "chương trình này đã được lên lịch chưa", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m140", "input": "tôi muốn biết thêm về sự kiện này", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m141", "input": "vui lòng soạn một email mới gửi tới đồng nghiệp", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m142", "input": "dự báo có tuyết không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m143", "input": "nhắc tôi vào ngày năm tháng ba hàng năm để sắp xếp những món quà kỷ niệm ngày cưới", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m144", "input": "gửi trả lời đến email cuối cùng", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m145", "input": "bật giáng sinh an lành", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m146", "input": "thêm địa chỉ mới vào danh bạ", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m147", "input": "thay đổi màu đèn của tôi thành màu xanh dương và làm ơn tắt đèn nhà bếp", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m148", "input": "cho tôi mô tả về mạch điện thoại thông minh", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m149", "input": "tôi muốn chơi video games", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m150", "input": "cho tôi thông báo mỗi giờ về tin tức thể thao", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m151", "input": "tìm một công thức nấu bữa tối tối nay", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m152", "input": "tweet ở", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m153", "input": "ê tin thể thao có gì đặc biệt không", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m154", "input": "chuyển đến bài hát tiếp theo trong danh sách", "checks": {"equals": "music"}, "group": "music"}
+{"id": "m155", "input": "bắt đầu một thư điện tử tới tâm", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m156", "input": "cài một báo thức vào ngày mai lúc sáu giờ sáng", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m157", "input": "thêm mục mới vào danh sách", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m158", "input": "vui lòng xóa danh sách sau", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m159", "input": "tôi muốn nghe bài limelight của rush", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m160", "input": "chơi tệp âm thanh đó mà tôi đang nghe hôm qua", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m161", "input": "bạn có thể giảm các đèn xuống không", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m162", "input": "sinh nhật của tôi ngày hai mươi bảy tháng sáu năm nay là vào ngày nào", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m163", "input": "xóa bút chì khỏi văn phòng phẩm", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m164", "input": "hiện tại họ đang gặp thời tiết như thế nào ở hà nội", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m165", "input": "kế hoạch ngày hôm nay là gì", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m166", "input": "bíp khi tôi nhận được một thư điện tử từ huy", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m167", "input": "bật danh sách phát nhạc mỹ tâm", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m168", "input": "tôi có nên mang áo mưa theo mình không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m169", "input": "phát b. t. s. từ danh sách nhạc rock của tôi", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m170", "input": "đăng bài mới nhất của tôi lên twitter về lazada", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m171", "input": "xóa báo thức ngày mai", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m172", "input": "gặp linh ba giờ ngày mai", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m173", "input": "tôi cần gửi email này bây giờ", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m174", "input": "tiêu năm đô la vào danh sách chi phí của tôi", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m175", "input": "bạn có thể pha một ly cà phê không", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m176", "input": "phát cho tôi âm nhạc bởi mỹ tâm", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m177", "input": "tôi cần làm gì để làm bánh cuốn", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m178", "input": "có bao nhiêu cơn lốc xoáy trong tháng này", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m179", "input": "bật vov", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m180", "input": "gửi báo cáo đến chăm sóc khách hàng", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m181", "input": "xóa toàn bộ những sự kiện với bích", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m182", "input": "tìm và đặt món", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m183", "input": "ô tô ở đâu rồi", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m184", "input": "xác nhận cài đặt báo thức của tôi", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m185", "input": "olley thay đổi ánh sáng thành màu xanh dương", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m186", "input": "màu của đèn nên là sáng mờ", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m187", "input": "tôi có nên mặc áo khoác hay không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m188", "input": "khi nào ngày sinh nhật của bạn tôi sắp tới", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m189", "input": "và bóng tối đã phủ xuống", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m190", "input": "phát trạm oldies", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m191", "input": "phát tiếp theo", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m192", "input": "mở danh sách phát sau tất cả youtube", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m193", "input": "đặt một pizza từ pizza hut", "checks": {"equals": "takeaway"}, "group": "takeaway"}
+{"id": "m194", "input": "cho tôi thêm ánh sáng", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m195", "input": "cho tôi biết nghề nghiệp của người nổi tiếng", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m196", "input": "hiển thị sự kiện trong lịch của tôi chiều thứ sáu này", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m197", "input": "bạn có thể tạo một kênh pandora cho adele được không", "checks": {"equals": "music"}, "group": "music"}
+{"id": "m198", "input": "gửi email đến địa chỉ liên lạc mới", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m199", "input": "đồng đô la có giá trị bao nhiêu so với đồng ơ rô", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m200", "input": "làm ơn lấy máy pha cà phê để làm cho tôi cốc cà phê", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m201", "input": "lên lịch một cuộc họp với mai vào lúc mười một giờ sáng thứ năm", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m202", "input": "có gì trong tin tức mới nhất trên c. n. n.", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m203", "input": "đại dương nào giáp với châu lục của chúng ta", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m204", "input": "bắt đầu danh sách phát và phát nhạc", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m205", "input": "tôi có bất kỳ email mới nào không", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m206", "input": "cho tôi tin tức phổ biến trên kênh mười bốn", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m207", "input": "đặt lời nhắc cho sinh nhật con gái của tôi", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m208", "input": "cho tôi danh sách các báo thức đã cài hiện tại", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m209", "input": "tình trạng giao thông ở cao tốc lào cai thế nào", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m210", "input": "tiếp theo phát bài sorry của justin bieber", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m211", "input": "cấp nguồn cho ổ cắm một", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m212", "input": "tôi không có đủ tiền để mua nintendo switch ngay bây giờ vì thế hãy bỏ nó ra khỏi danh sách mong muốn amazon", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m213", "input": "tìm cho tôi một truyện cười liên quan đến bóng chày", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m214", "input": "làm đặt một vé tàu hỏa từ hà nội đến vinh buổi sáng ngày mai", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m215", "input": "bạn nghĩ gì về tương lai", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m216", "input": "lễ phục sinh trong năm hai không mười tám là khi nào", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m217", "input": "bộ phim nào đang chiều xung quanh đây", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m218", "input": "siri vui lòng tắt đèn phòng tắm", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m219", "input": "ai đang phát trực tiếp trên facebook ngay bây giờ", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m220", "input": "luộc", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m221", "input": "xóa danh sách nhạc quốc tế của tôi khỏi danh sách phát", "checks": {"equals": "lists"}, "group": "lists"}
+{"id": "m222", "input": "nói to lên", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m223", "input": "ngày sinh của taylor lautner là khi nào", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m224", "input": "vé tàu khứ hồi đến new york giá bao nhiêu", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m225", "input": "thời gian hiện tại ở sài gòn", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m226", "input": "tôi cần một báo thức đặt lúc năm giờ rưỡi sáng ngày mai", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m227", "input": "bạn có thể đánh dấu tôi bận cho một sự kiện ngày mai lúc hai giờ chiều không", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m228", "input": "phát kênh radio sirius xm", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m229", "input": "bài hát hay", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m230", "input": "cuộc họp một giờ chiều thứ sáu tổ chức ở đâu trong thành phố hồ chí minh", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m231", "input": "kim lý cao bao nhiêu", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m232", "input": "cho tôi xin danh sách các khách sạn năm sao ở hà nội được không", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m233", "input": "thông tin cho hồ ngọc hà", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m234", "input": "phát bản nhạc được hát của katty perry", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m235", "input": "cho tôi thời gian của tàu hỏa", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m236", "input": "làm tăng đèn lên", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m237", "input": "giá bao nhiêu để mua cổ phiếu ở apple", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m238", "input": "bạn có thể làm cho tôi một cốc cà phê olly", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m239", "input": "có lễ hội văn hóa nào ở hà nội không", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m240", "input": "tôi muốn một ly cà phê", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m241", "input": "alexa vui lòng gửi một thư điện tử đến mẹ", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m242", "input": "tắt ổ cắm thông minh", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m243", "input": "phát mỹ tâm người hãy quên em đi", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m244", "input": "xóa sự kiện thành công", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m245", "input": "phát các bài hát", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m246", "input": "cho tôi một nhắc nhở trước hai mươi bốn giờ về cuộc họp thứ sáu với edg", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m247", "input": "thêm bài hát này cho bài hát đang phát kế tiếp", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m248", "input": "cho tôi biết một số nơi du lịch tốt nhất để đến thăm ở việt nam", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m249", "input": "cách tốt nhất để nấu món bún là gì", "checks": {"equals": "cooking"}, "group": "cooking"}
+{"id": "m250", "input": "các kế hoạch của tôi trong tháng năm là gì", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m251", "input": "bạn sẽ đánh dấu rằng tôi có một cuộc họp với hải vào lúc ba giờ ngày mai chứ", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m252", "input": "lên lịch cuộc hẹn một giờ vào thứ bảy", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m253", "input": "phát bài hát trước đó", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m254", "input": "vui lòng bắt đầu trò clash of clans", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m255", "input": "đặt độ sáng của các đèn cao hơn", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m256", "input": "nếu nó tới từ một nơi rất quen thuộc hãy đánh dấu nó là quan trọng", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m257", "input": "chơi radio bây giờ", "checks": {"equals": "play"}, "group": "play"}
+{"id": "m258", "input": "vui lòng lưu trữ những tin nhắn đã đọc", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m259", "input": "làm ơn cho tôi xem thời tiết vào ngày mai ở costa mesa", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m260", "input": "giờ bây giờ", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m261", "input": "nhắc tôi gọi cho mẹ vào thứ ba hàng tuần lúc mười giờ sáng", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m262", "input": "làm ơn bạn có thể tăng độ sáng đèn giùm tôi không", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m263", "input": "làm thế nào để tôi có thể đến trạm tàu hỏa mua vé", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m264", "input": "bạn có thể liên hệ với thế giới di động và nói rằng máy giặt của tôi đang cháy", "checks": {"equals": "social"}, "group": "social"}
+{"id": "m265", "input": "nhắc tôi nhớ rằng tôi thích bài hát đó", "checks": {"equals": "music"}, "group": "music"}
+{"id": "m266", "input": "tôi muốn những thứ tương tự trong nhà bếp có một màu khác", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m267", "input": "sự kiện mới", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m268", "input": "sẽ có mưa ngày mai ở rome phải không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m269", "input": "tham khảo các sự kiện địa phương gần đây", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m270", "input": "những đội nào đang chơi hôm nay ở giải vô địch quốc gia", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m271", "input": "trả lời email của hùng", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m272", "input": "miêu tả địa ngục", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m273", "input": "vui lòng đặt một vé của tàu thống nhất từ sài gòn", "checks": {"equals": "transport"}, "group": "transport"}
+{"id": "m274", "input": "dự báo thời tiết cho ba mươi ba nghìn bảy trăm bảy mươi tư", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m275", "input": "có lễ hội ẩm thực trong vùng không", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m276", "input": "hôm nay tôi đã giúp một người nghèo", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m277", "input": "dọn dẹp tất cả mọi thứ trên lịch của tôi", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m278", "input": "đặt báo thức chỉ cho sáu giờ sáng ngày thứ hai", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m279", "input": "cho tôi biết một nơi có tuyết bây giờ", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m280", "input": "nhiệt độ của ngày mai có nóng không", "checks": {"equals": "weather"}, "group": "weather"}
+{"id": "m281", "input": "đặt thông báo cho báo mới", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m282", "input": "tạo một lời nhắc để thông báo tôi một giờ trước bữa gặp gỡ ăn trưa", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m283", "input": "gửi một thư điện tử tới huy hỏi anh ấy tối nay mấy giờ sẽ về nhà", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m284", "input": "giá cổ phiếu", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m285", "input": "giảm âm lượng đi năm mươi phần trăm", "checks": {"equals": "audio"}, "group": "audio"}
+{"id": "m286", "input": "bật ổ cắm thông minh mới", "checks": {"equals": "iot"}, "group": "iot"}
+{"id": "m287", "input": "tỷ giá giữa pesos và yên", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m288", "input": "bạn có thể vui lòng cung cấp cho tôi những tin tức từ các nguồn mới nhất", "checks": {"equals": "news"}, "group": "news"}
+{"id": "m289", "input": "kim lí bao nhiêu tuổi", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m290", "input": "nhắc tôi về cuộc họp ngày mai một giờ trước", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m291", "input": "những gì được lên lịch trên lịch của tôi hôm nay", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m292", "input": "ngày mùng bốn tháng mười năm một nghìn chín trăm tám mươi hai là thứ mấy", "checks": {"equals": "datetime"}, "group": "datetime"}
+{"id": "m293", "input": "đánh thức tôi", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m294", "input": "mấy giờ báo thức của tôi reo", "checks": {"equals": "alarm"}, "group": "alarm"}
+{"id": "m295", "input": "điều gì xảy ra với tôi nếu bạn trở nên có tri giác", "checks": {"equals": "general"}, "group": "general"}
+{"id": "m296", "input": "lịch trình của tôi hôm nay là gì", "checks": {"equals": "calendar"}, "group": "calendar"}
+{"id": "m297", "input": "các bộ phim nào sẽ chiếu tối nay", "checks": {"equals": "recommendation"}, "group": "recommendation"}
+{"id": "m298", "input": "câu trả lời cho vũ trụ là gì", "checks": {"equals": "qa"}, "group": "qa"}
+{"id": "m299", "input": "có bất kỳ thư nào từ amazon từ hôm nay không", "checks": {"equals": "email"}, "group": "email"}
+{"id": "m300", "input": "xe mô hình hàng đầu", "checks": {"equals": "general"}, "group": "general"}

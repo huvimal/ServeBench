@@ -1,0 +1,19 @@
+Classify the Vietnamese request to a voice assistant. Answer with exactly one word from this list and nothing else.
+- alarm
+- audio: volume
+- calendar
+- cooking: recipes
+- datetime: current time, time zones
+- email
+- general: jokes, small talk, anything else
+- iot: lights, plugs, cleaning robots, coffee machines
+- lists: to-do and shopping lists
+- music: music likes and settings
+- news
+- play: start music, radio, podcasts, audiobooks, games
+- qa: facts, definitions, currency, stocks, maths
+- recommendation: places, events and films nearby
+- social: social media posts
+- takeaway: food orders and delivery
+- transport: tickets, taxis, traffic, directions
+- weather
