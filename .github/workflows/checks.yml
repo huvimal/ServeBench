@@ -1,15 +1,55 @@
-name: ServeBench checks
-on: [push, pull_request]
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened, labeled]
 permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
-        with:
-          python-version: '3.11'
-      - run: python -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
-      - run: python -m pip install -r requirements.txt
+        with: {python-version: "3.12"}
+      - run: pip install ruff
+      - run: ruff check .
+      - run: python -m unittest discover -s llm/tests -t . -v
+  encoder:
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: encoder}}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.11", cache: pip, cache-dependency-path: encoder/requirements.txt}
+      - run: pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
+  # The label "benchmark" measures Qwen2.5 1.5B with llama.cpp on a free runner.
+  llm:
+    if: github.event.action == 'labeled' && github.event.label.name == 'benchmark'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {kind: quantisation, files: "fp16 q8_0 q5_k_m q4_k_m q3_k_m q2_k"}
+          - {kind: prefix, files: "q4_k_m"}
+          - {kind: parallel, files: "q4_k_m"}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - name: Get llama.cpp and the model files
+        run: |
+          set -o pipefail
+          lscpu | grep -E "Model name|^CPU\(s\)"
+          mkdir -p models
+          echo "LLAMA_SERVER=$(python -m llm.get_llama_cpp)" >> "$GITHUB_ENV"
+          for q in ${{ matrix.files }}; do curl -fsSL --retry 3 -o "models/$q.gguf" "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-$q.gguf"; done; ls -l models
+      - run: python -m llm.bench ${{ matrix.kind }} $(for q in ${{ matrix.files }}; do echo models/$q.gguf; done)
+      - if: failure()
+        run: tail -40 llama-server-*.log

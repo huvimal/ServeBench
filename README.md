@@ -1,105 +1,58 @@
 # ServeBench
 
-Measured CPU model-serving optimization: the same pretrained text encoder under PyTorch FP32, ONNX Runtime FP32 and dynamic INT8 MatMul quantization. Includes bounded admission, dynamic batching, deadlines, a real HTTP load generator and a local semantic-search demo.
+How fast can a language model run on an ordinary CPU, and what does the speed cost in quality? Three measured experiments with Qwen2.5 1.5B and [llama.cpp](https://github.com/ggml-org/llama.cpp), plus an earlier one with a text encoder.
 
-Verified local CPU run: batch-1 isolated p50 was **10.27 ms / 4.03 ms / 2.96 ms** for PyTorch / ONNX FP32 / ONNX INT8. All **960 normal HTTP requests** succeeded. Batching did not improve concurrency-8 goodput in this run, and INT8 changed four of 24 top retrieval results. See [measured results and limitations](RESULTS.md), [verification evidence](VALIDATION.md) and the [full frozen report](benchmarks/run-v2.json).
+![Speed and accuracy of six versions of the same model](docs/quantisation.png)
 
-## What this measures
+## Results
 
-The base is [sentence-transformers/paraphrase-MiniLM-L3-v2](https://huggingface.co/sentence-transformers/paraphrase-MiniLM-L3-v2), Apache-2.0, pinned to revision `4ca70771034acceecb2e72475f72050fcdde4ddc`. The actual pretrained weights produce 384-dimensional embeddings. All backends use the same tokenizer, attention-mask mean pooling, L2 normalization and explicit 128-token limit. Overlength input is rejected, never silently truncated. There is no remote inference API, fine-tuning or paid service.
+Measured on a free GitHub runner with 4 virtual CPUs. Accuracy is the share of 300 Vietnamese requests sorted into the right one of 18 classes.
 
-```mermaid
-flowchart LR
-    M[Pinned pretrained encoder] --> T[PyTorch FP32]
-    M --> E[Export and validate ONNX]
-    E --> F[ONNX FP32]
-    E --> Q[Dynamic INT8 MatMul]
-    T --> B[Fixed serving backend]
-    F --> B
-    Q --> B
-    B --> A[Bounded queue and dynamic batching]
-    A --> H[FastAPI embedding endpoint]
-    H --> L[Loopback HTTP load measurement]
+| Weights | Size | Writing speed | Accuracy | Answers that became wrong / right |
+| --- | ---: | ---: | ---: | ---: |
+| FP16 | 3,395 MiB | 10.7 tokens/s | 52.7% | – |
+| **Q8** | **1,807 MiB** | **19.8 tokens/s** | **52.3%** | **1 / 0** |
+| Q5_K_M | 1,226 MiB | 22.8 tokens/s | 48.3% | 14 / 1 |
+| Q4_K_M | 1,066 MiB | 30.1 tokens/s | 46.7% | 23 / 5 |
+| Q3_K_M | 882 MiB | 26.4 tokens/s | 44.0% | 44 / 18 |
+| Q2_K | 718 MiB | 31.1 tokens/s | 19.0% | 105 / 4 |
+
+- **Q8 is the safe choice here.** It is 1.9 times as fast as FP16 and changed one correct answer out of 300.
+- **The popular Q4_K_M costs six points.** It is 2.8 times as fast, but 23 answers became wrong and only 5 became right. A quick look at a few chats would not show this.
+- **Smaller is not always faster.** Q3_K_M is smaller than Q4_K_M and slower.
+- **Reusing the shared instructions saved the most waiting.** The median time to the first token fell from 2,590 ms to 297 ms, because only 16 of 186 prompt tokens had to be computed.
+- **Answering requests together helped little on a CPU.** Four at once gave 26.0 tokens per second in total instead of 22.3, and eight gave 22.7.
+
+All tables are in [reports/llm.md](reports/llm.md).
+
+## How it works
+
+Each version runs in its own `llama-server` process. [`llm/bench.py`](llm/bench.py) sends the same requests to each one and reads the speeds that the server reports. Peak memory comes from the operating system.
+
+Every version answers the same 300 questions, so they are compared answer by answer. A model that gets 23 answers wrong and 5 right has changed in a direction. One that gets 14 wrong and 14 right has only changed.
+
+## Run it
+
+Python 3.12 is enough for the benchmark. It needs a [llama.cpp](https://github.com/ggml-org/llama.cpp/releases) build and [model files](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF) in GGUF format:
+
+```bash
+export LLAMA_SERVER=$(python -m llm.get_llama_cpp)     # Linux x64
+python -m llm.bench quantisation models/fp16.gguf models/q8_0.gguf models/q4_k_m.gguf
+python -m llm.bench prefix models/q4_k_m.gguf
+python -m llm.bench parallel models/q4_k_m.gguf
 ```
 
-Two measurement layers prevent confusing model speed with service behavior:
+Or add the label `benchmark` to a pull request, and GitHub downloads everything and runs all three.
 
-- **Isolated forward:** pretokenized inputs, batches 1 and 8, 5 warm-ups and 48 timed calls per size. Includes tensor conversion and model execution, excluding tokenization, queueing, HTTP and serialization. Default 48 calls complete balanced cycles of the fixed short/long workload; batch padding patterns still differ.
-- **End-to-end:** real Uvicorn processes, loopback HTTP, identical mixed-length requests, concurrency 1 and 8, batching off/on, successful p50/p95, all-attempt latency, goodput and error rates. A separate short-deadline burst exercises overload behavior.
+Tests use a stand-in server and need no model: `python -m unittest discover -s llm/tests -t .`
 
-The quality set contains 24 self-authored fictional help documents and 24 paraphrased queries with one designated relevant document each. Recall@1, Recall@3, MRR, embedding drift and top-1 agreement to PyTorch are measured. No benchmark inputs train, calibrate or select the model. This tiny authored set is not an independent real-customer benchmark. See [DATA_CARD.md](DATA_CARD.md).
+## Text encoder
 
-Quality encoding uses batches of 8. Dynamic INT8 output may depend on batch composition; quality under every API batching pattern has not been established.
+[`encoder/`](encoder/README.md) holds an earlier experiment with a small embedding model. ONNX with INT8 cut the median time from 10.27 ms to 2.96 ms on a laptop CPU, and changed the top search result for 4 of 24 queries. It also includes an API with dynamic batching and overload protection.
 
-## Setup — Python 3.11, CPU
+## Limits
 
-```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
-.\.venv\Scripts\python.exe -m pip install torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe download_model.py
-.\.venv\Scripts\python.exe export_model.py
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
-
-The model downloader validates pinned safetensors weights against upstream SHA-256. Local inference checks source and exported-artifact hashes and disables remote model code. `private/` contains model artifacts and is not committed. Re-run the download/export steps on another machine.
-
-`requirements-lock-windows.txt` records the exact verified Windows/Python 3.11 CPU environment. Use the official CPU index as an extra package source if installing this lock; the `torch==2.10.0+cpu` wheel is not supplied by ordinary PyPI. The bounded requirements are used separately for the unexecuted Linux CI/Docker scaffolds.
-
-## Run actual measurements
-
-Close other model demos/heavy applications first; do not run the search UI concurrently with a benchmark.
-
-```powershell
-.\.venv\Scripts\python.exe -X utf8 run_benchmarks.py --output reports/my-run.json
-```
-
-This performs all three actual model benchmarks and six sequential single-worker API configurations. Each uses two inference threads, max batch 1 or 8, 0 or 5 ms batching wait, and an admission queue of 16. Each configuration receives 80 requests at concurrency 1 and another 80 at concurrency 8, after three warm-up requests. Reports include raw latency/status samples. Existing final output filenames are not overwritten; use a new filename for a new run. Temporary per-backend files/server logs under `reports/` may be replaced; preserve a complete report when comparing runs.
-
-Every backend/configuration is measured in a fresh process. RSS is sampled at 10 ms intervals and includes Python, imported libraries, tokenizer and model, not just weights. The CPU-only PyTorch import is present in all backends. RSS is not GPU memory or an exact allocator peak. Isolated-process memory sampling begins before engine load. HTTP memory sampling begins after readiness and follows the actual API worker PID, validated as a descendant of the launched process; it excludes startup/model-load peaks. This matters on Windows where the virtual-environment launcher can be a separate small process.
-
-The load generator uses closed-loop concurrent workers and HTTP keep-alive with no retries. Fast 429/504 errors are not counted as successful throughput. These measurements do not establish open-loop capacity, public Internet latency, sustained production load, distributed scale or a universal speedup. A single run has uncontrolled power/thermal/background-task effects. INT8 may be slower or change retrieval results; keep those outcomes.
-
-## API
-
-```powershell
-$env:SERVEBENCH_BACKEND = "onnx-int8"
-.\.venv\Scripts\python.exe -m uvicorn api:app --host 127.0.0.1 --port 8520 --workers 1
-```
-
-Open `http://127.0.0.1:8520/docs`. `POST /embed` body:
-
-```json
-{"text":"How do I stop automatic monthly renewals?","timeout_ms":2000}
-```
-
-The response contains a 384-value normalized embedding, observed batch size and server timing. `/metrics` shows cumulative queue/batch/outcome counters. A fixed backend per server process avoids accidental cross-backend mixing. Environment options: `SERVEBENCH_THREADS` (default 2), `SERVEBENCH_BATCH` (8), `SERVEBENCH_WAIT_MS` (5), `SERVEBENCH_QUEUE` (16).
-
-- 422: invalid input or more than 128 tokens.
-- 429: admission queue full; no hidden retry.
-- 504: request deadline expired.
-
-There is one executor inference worker and at most one running batch. The queue bounds waiting requests, while the current batch may contain up to 8 more. A timed-out running native inference call cannot be interrupted safely: it finishes on the same worker, its late result is discarded, and no extra worker is spawned. A batch containing an invalid text does not invalidate its neighbors. Token-limit validation and the final batch tokenize occur in the inference worker; that preprocessing overhead is included in HTTP results. This queue/deadline demonstration is not authentication or a public deployment policy.
-
-Optional separate load test against the running API:
-
-```powershell
-.\.venv\Scripts\python.exe load_test.py --requests 80 --concurrency 8 --output reports/custom-load.json
-```
-
-## Local search demo
-
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1 --server.port 8518
-```
-
-The UI shows measured tables and searches the authored documents with the selected actual local engine. Its search timer excludes model/corpus load. It does not measure HTTP service latency. Similarity scores are not probabilities.
-
-## Test and deployment scope
-
-Unit tests use explicit fake inference functions to check queue bounds, result mapping, partial batches, deadline/cancellation behavior, failure recovery, API input validation and metric arithmetic. Real model/export/HTTP checks are performed separately by the benchmark scripts. A unit-test count is not a quality score.
-
-Docker and CI configuration are scaffolds unless execution is explicitly recorded in the validation document. The API has no authentication and is intended for loopback. No input data is sent to an inference provider. Do not expose this demo publicly or submit sensitive customer data.
-
-References: [ONNX Runtime quantization](https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html), [PyTorch 2.10 ONNX export](https://docs.pytorch.org/docs/2.10/onnx.html). INT8 here refers to supported dynamically quantized MatMul weights; embeddings, normalization and other operations remain floating point.
+- One model, one task and one run on a shared machine. Speeds on your hardware will differ.
+- 1.5B is weak at this task. A stronger model may lose less from the same quantisation.
+- The differences between Q5, Q4 and Q3 are a few points and could change places on another test.
+- On a GPU, answering requests together usually helps far more than it did here.
